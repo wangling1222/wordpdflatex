@@ -1,0 +1,5 @@
+{
+  "name": "Doc2LaTeX Converter",
+  "description": "A professional tool powered by Gemini AI to convert Word and PDF documents into high-quality LaTeX projects, preserving math formulas, tables, and extracting images.",
+  "requestFramePermissions": []
+}
